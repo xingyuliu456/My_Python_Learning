@@ -21,6 +21,7 @@ def timer(func):
     def gf(*args, **kwargs): # 通过提供不定量的参数，来适应不同的函数
         start_time = time.time()
         func(*args, **kwargs)
+        print(args, kwargs)
         end_time = time.time()
         print('运行时间为：', end_time - start_time)
     return gf # 返回嵌套函数地址
